@@ -1,0 +1,7 @@
+Country Code
+Average Cost for two
+Price range
+Votes
+Aggregate rating
+Has_Table_Booking
+Has_Online_Delivery
