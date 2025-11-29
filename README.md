@@ -103,14 +103,18 @@ Worst Predicted:
 ```
 cuisine-classification/
 ├── README.md
+├── requirements.txt
 ├── data/
 │   └── restaurant_data.csv
 ├── src/
 │   ├── 01_data_exploration.py
 │   ├── 02_data_preprocessing.py
 │   └── 03_model_training.py
-└── docs/
-    └── PROJECT_DOCUMENTATION.md
+└── visualizations/
+    ├── cuisine_distribution.png
+    ├── confusion_matrix.png
+    ├── model_performance.png
+    └── feature_importance.png
 ```
 
 ## 💡 Future Improvements
